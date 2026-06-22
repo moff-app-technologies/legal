@@ -20,9 +20,9 @@ The App uses the following third‑party SDKs, which collect limited data:
 
 - **Google AdMob (advertising).** Shows interstitial and rewarded ads.
   AdMob may collect a device/advertising identifier, ad‑interaction data,
-  coarse region, and diagnostics to serve and measure ads. The App does
-  **not** request tracking permission, so **only non‑personalized ads** are
-  shown.
+  coarse region, and diagnostics to serve and measure ads. If you allow
+  tracking (see §3), ads may be personalized; otherwise only
+  non‑personalized ads are shown.
 - **Firebase Analytics (anonymous usage).** Aggregated, event‑level usage
   (e.g. "level cleared", "stage selected"), settings such as UI language,
   and a randomly generated install identifier. No game content is tied to
@@ -40,13 +40,14 @@ confirmation that a purchase occurred, never your card details.
 
 To display and measure ads, understand which features are used, fix
 crashes, and respond to support requests. We do not sell your personal
-data, and we do not use your data to track you across other companies'
-apps or websites.
+data. If you allow tracking (§3), ad partners may use your advertising
+identifier to personalize and measure ads.
 
 ### 3. Your choices
 
-- **Tracking (iOS):** The App does not request App Tracking Transparency
-  permission; only non‑personalized ads are shown.
+- **Tracking (iOS):** On first launch we ask, via Apple's App Tracking
+  Transparency, whether ads may be personalized. You can change this any
+  time in iOS *Settings → Privacy & Security → Tracking*.
 - You can turn background music and haptics on or off in *Settings*.
 
 ### 4. Children
@@ -81,8 +82,9 @@ Gravshot（以下「本アプリ」）は Moff App Technologies が提供する�
 
 - **Google AdMob（広告）**: インタースティシャル/リワード広告を表示します。
   広告の配信・計測のため、デバイス/広告識別子、広告操作データ、おおまかな
-  地域、診断情報を収集することがあります。本アプリは**トラッキング許可を
-  求めず、非パーソナライズ広告のみ**を表示します。
+  地域、診断情報を収集することがあります。トラッキングを許可した場合（§3）は
+  広告がパーソナライズされ、許可しない場合は非パーソナライズ広告のみを
+  表示します。
 - **Firebase Analytics（匿名の利用統計）**: 集計レベルの操作イベント（例:
   「レベルクリア」「ステージ選択」）、UI 言語などの設定、ランダムな
   インストール識別子。ゲーム内容が個人に紐づくことはありません。
@@ -97,13 +99,14 @@ Gravshot（以下「本アプリ」）は Moff App Technologies が提供する�
 ### 2. 利用目的
 
 広告の表示・計測、利用機能の把握、クラッシュ修正、サポート対応のため。
-個人データの販売は行わず、他社のアプリ/サイトをまたいだトラッキングにも
-利用しません。
+個人データの販売は行いません。トラッキングを許可した場合（§3）は、広告
+パートナーが広告識別子を用いて広告のパーソナライズ・計測を行うことがあります。
 
 ### 3. 選択肢
 
-- **トラッキング（iOS）**: 本アプリは App Tracking Transparency の許可を
-  求めません。非パーソナライズ広告のみを表示します。
+- **トラッキング（iOS）**: 初回起動時に App Tracking Transparency で
+  広告のパーソナライズ可否を確認します。iOS の「設定 → プライバシーと
+  セキュリティ → トラッキング」でいつでも変更できます。
 - BGM・振動（ハプティクス）は「設定」でオン/オフできます。
 
 ### 4. 子どもについて
