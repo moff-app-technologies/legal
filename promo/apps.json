@@ -1,18 +1,86 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
-  "note": "自社アプリ相互紹介の一覧（@game/core crosspromo）。公開先: https://moff-app-technologies.github.io/legal/promo/apps.json 。編集したら python3 apps/game/_core/scripts/gen_promo_default.py で core の同梱一覧も更新する。",
+  "updated": "2026-12-27",
+  "note": "自社アプリ相互紹介の一覧（@game/core crosspromo）。promo_auto.py が作る。手で編集しない。",
   "providerToken": "128895184",
+  "max": 5,
   "apps": [
+    {
+      "id": "yakou",
+      "appStoreId": "6849034719",
+      "scheme": "moffapp-yakou",
+      "icon": "icons/yakou.jpg",
+      "priority": 60,
+      "enabled": true,
+      "eligible": [
+        "*"
+      ],
+      "showIn": [
+        "glowve",
+        "gravshot",
+        "mawashi",
+        "tsurimobile",
+        "macarow",
+        "floepals",
+        "timberyard",
+        "gemstrand"
+      ],
+      "name": {
+        "ja": "夜光の入り江",
+        "en": "Yakou",
+        "zh": "夜光之湾",
+        "zh-Hant": "夜光之灣",
+        "ko": "야광의 만",
+        "es": "Yakou",
+        "pt": "Yakou",
+        "fr": "Yakou",
+        "de": "Yakou",
+        "it": "Yakou",
+        "ru": "Yakou",
+        "tr": "Yakou",
+        "id": "Yakou",
+        "th": "Yakou",
+        "vi": "Yakou",
+        "pl": "Yakou"
+      },
+      "tagline": {
+        "ja": "水面に触れて灯をともす、静かな脳トレ",
+        "en": "Calm logic game by moonlight",
+        "zh": "轻触水面点亮灯笼，安静的烧脑游戏",
+        "zh-Hant": "輕觸水面點亮燈籠，安靜的燒腦遊戲",
+        "ko": "수면을 건드려 등불을 켜는 잔잔한 두뇌 게임",
+        "es": "Puzle de lógica bajo la luna",
+        "pt": "Quebra-cabeça calmo sob a lua",
+        "fr": "Casse-tête calme sous la lune",
+        "de": "Stilles Denkspiel im Mondlicht",
+        "it": "Rompicapo rilassante di notte",
+        "ru": "Спокойная головоломка при луне",
+        "tr": "Ay ışığında sakin mantık oyunu",
+        "id": "Logika santai di bawah bulan",
+        "th": "เกมฝึกสมองสงบใต้แสงจันทร์",
+        "vi": "Giải đố tĩnh lặng đêm trăng",
+        "pl": "Spokojna łamigłówka nocą"
+      }
+    },
     {
       "id": "glowve",
       "appStoreId": "6779669200",
       "scheme": "moffapp-glowve",
       "icon": "icons/glowve.jpg",
-      "priority": 40,
+      "priority": 50,
       "enabled": true,
-      "showIn": [
+      "eligible": [
         "*"
+      ],
+      "showIn": [
+        "gravshot",
+        "toppltower",
+        "mawashi",
+        "tsurimobile",
+        "yakou",
+        "macarow",
+        "zekkei",
+        "floepals"
       ],
       "name": {
         "ja": "Glowve",
@@ -56,10 +124,21 @@
       "appStoreId": "6782614658",
       "scheme": "moffapp-gravshot",
       "icon": "icons/gravshot.jpg",
-      "priority": 50,
+      "priority": 40,
       "enabled": true,
-      "showIn": [
+      "eligible": [
         "*"
+      ],
+      "showIn": [
+        "glowve",
+        "toppltower",
+        "mawashi",
+        "tsurimobile",
+        "yakou",
+        "macarow",
+        "zekkei",
+        "timberyard",
+        "gemstrand"
       ],
       "name": {
         "ja": "Gravshot",
@@ -99,108 +178,26 @@
       }
     },
     {
-      "id": "toppltower",
-      "appStoreId": "6788920423",
-      "scheme": "moffapp-toppltower",
-      "icon": "icons/toppltower.jpg",
-      "priority": 30,
-      "enabled": false,
-      "showIn": [
-        "*"
-      ],
-      "name": {
-        "ja": "Toppl Tower",
-        "en": "Toppl Tower",
-        "zh": "Toppl Tower",
-        "zh-Hant": "Toppl Tower",
-        "ko": "Toppl Tower",
-        "es": "Toppl Tower",
-        "pt": "Toppl Tower",
-        "fr": "Toppl Tower",
-        "de": "Toppl Tower",
-        "it": "Toppl Tower",
-        "ru": "Toppl Tower",
-        "tr": "Toppl Tower",
-        "id": "Toppl Tower",
-        "th": "Toppl Tower",
-        "vi": "Toppl Tower",
-        "pl": "Toppl Tower"
-      },
-      "tagline": {
-        "ja": "ワンタップでブロック積み、宇宙まで",
-        "en": "One-tap timing game to space",
-        "zh": "一触即叠，从天空堆到宇宙",
-        "zh-Hant": "一觸即疊，從天空堆到宇宙",
-        "ko": "한 번의 탭으로 우주까지",
-        "es": "Un toque, del cielo al espacio",
-        "pt": "Um toque, do céu ao espaço",
-        "fr": "Un tap, du ciel jusqu’à l’espace",
-        "de": "Ein Tipp, vom Himmel ins All",
-        "it": "Un tocco, dal cielo allo spazio",
-        "ru": "Тап за тапом — до космоса",
-        "tr": "Tek dokunuşla gökten uzaya",
-        "id": "Sekali ketuk sampai ke angkasa",
-        "th": "แตะเดียว ต่อจากฟ้าสู่อวกาศ",
-        "vi": "Một chạm, từ trời lên vũ trụ",
-        "pl": "Jeden tap, od nieba po kosmos"
-      }
-    },
-    {
-      "id": "mawashi",
-      "appStoreId": "6843569329",
-      "scheme": "moffapp-mawashi",
-      "icon": "icons/mawashi.jpg",
-      "priority": 50,
-      "enabled": true,
-      "showIn": [
-        "*"
-      ],
-      "name": {
-        "ja": "Cycle Four",
-        "en": "Cycle Four",
-        "zh": "Cycle Four",
-        "zh-Hant": "Cycle Four",
-        "ko": "Cycle Four",
-        "es": "Cycle Four",
-        "pt": "Cycle Four",
-        "fr": "Cycle Four",
-        "de": "Cycle Four",
-        "it": "Cycle Four",
-        "ru": "Cycle Four",
-        "tr": "Cycle Four",
-        "id": "Cycle Four",
-        "th": "Cycle Four",
-        "vi": "Cycle Four",
-        "pl": "Cycle Four"
-      },
-      "tagline": {
-        "ja": "抜いて落とす、新感覚の4目並べ",
-        "en": "Two-player board game vs CPU",
-        "zh": "抽出再落下，全新玩法的四连棋",
-        "zh-Hant": "抽出再落下，全新玩法的四連棋",
-        "ko": "빼서 다시 떨어뜨리는 새로운 4목",
-        "es": "Duelo a dos o contra la IA",
-        "pt": "Duelo a dois ou contra a IA",
-        "fr": "Duel à deux ou contre l’IA",
-        "de": "Brettspiel für 2 oder gegen KI",
-        "it": "Sfida a due o contro l’IA",
-        "ru": "Дуэль вдвоем или против ИИ",
-        "tr": "Arkadaşla ya da YZ'ye karşı",
-        "id": "Duel berdua atau lawan AI",
-        "th": "เล่นสองคนหรือสู้กับ AI",
-        "vi": "Đấu hai người hoặc với máy",
-        "pl": "Pojedynek we dwoje lub z SI"
-      }
-    },
-    {
       "id": "tsurimobile",
       "appStoreId": "6843569516",
       "scheme": "moffapp-tsurimobile",
       "icon": "icons/tsurimobile.jpg",
-      "priority": 50,
+      "priority": 30,
       "enabled": true,
-      "showIn": [
+      "eligible": [
         "*"
+      ],
+      "showIn": [
+        "glowve",
+        "gravshot",
+        "toppltower",
+        "mawashi",
+        "yakou",
+        "macarow",
+        "zekkei",
+        "floepals",
+        "timberyard",
+        "gemstrand"
       ],
       "name": {
         "ja": "Hangwise",
@@ -240,50 +237,121 @@
       }
     },
     {
-      "id": "yakou",
-      "appStoreId": "6849034719",
-      "scheme": "moffapp-yakou",
-      "icon": "icons/yakou.jpg",
-      "priority": 60,
+      "id": "macarow",
+      "appStoreId": "6848175083",
+      "scheme": "moffapp-macarow",
+      "icon": "icons/macarow.jpg",
+      "priority": 20,
       "enabled": true,
-      "showIn": [
+      "eligible": [
         "*"
       ],
+      "showIn": [
+        "glowve",
+        "gravshot",
+        "toppltower",
+        "mawashi",
+        "tsurimobile",
+        "yakou",
+        "zekkei",
+        "floepals",
+        "timberyard",
+        "gemstrand"
+      ],
       "name": {
-        "ja": "夜光の入り江",
-        "en": "Yakou",
-        "zh": "夜光之湾",
-        "zh-Hant": "夜光之灣",
-        "ko": "야광의 만",
-        "es": "Yakou",
-        "pt": "Yakou",
-        "fr": "Yakou",
-        "de": "Yakou",
-        "it": "Yakou",
-        "ru": "Yakou",
-        "tr": "Yakou",
-        "id": "Yakou",
-        "th": "Yakou",
-        "vi": "Yakou",
-        "pl": "Yakou"
+        "ja": "Macarow",
+        "en": "Macarow",
+        "zh": "Macarow",
+        "zh-Hant": "Macarow",
+        "ko": "Macarow",
+        "es": "Macarow",
+        "pt": "Macarow",
+        "fr": "Macarow",
+        "de": "Macarow",
+        "it": "Macarow",
+        "ru": "Macarow",
+        "tr": "Macarow",
+        "id": "Macarow",
+        "th": "Macarow",
+        "vi": "Macarow",
+        "pl": "Macarow"
       },
       "tagline": {
-        "ja": "水面に触れて灯をともす、静かな脳トレ",
-        "en": "Calm logic game by moonlight",
-        "zh": "轻触水面点亮灯笼，安静的烧脑游戏",
-        "zh-Hant": "輕觸水面點亮燈籠，安靜的燒腦遊戲",
-        "ko": "수면을 건드려 등불을 켜는 잔잔한 두뇌 게임",
-        "es": "Puzle de lógica bajo la luna",
-        "pt": "Quebra-cabeça calmo sob a lua",
-        "fr": "Casse-tête calme sous la lune",
-        "de": "Stilles Denkspiel im Mondlicht",
-        "it": "Rompicapo rilassante di notte",
-        "ru": "Спокойная головоломка при луне",
-        "tr": "Ay ışığında sakin mantık oyunu",
-        "id": "Logika santai di bawah bulan",
-        "th": "เกมฝึกสมองสงบใต้แสงจันทร์",
-        "vi": "Giải đố tĩnh lặng đêm trăng",
-        "pl": "Spokojna łamigłówka nocą"
+        "ja": "1本の筒に1つの味。箱詰めパズル",
+        "en": "Pack each tube with one flavor",
+        "zh": "一个筒只装一种口味",
+        "zh-Hant": "一個筒只裝一種口味",
+        "ko": "통 하나에 한 가지 맛",
+        "es": "Un sabor por tubo",
+        "pt": "Um sabor por tubo",
+        "fr": "Un parfum par tube",
+        "de": "Eine Sorte pro Röhre",
+        "it": "Un gusto per tubo",
+        "ru": "Один вкус в каждой тубе",
+        "tr": "Her tüpe tek bir tat",
+        "id": "Satu rasa di setiap tabung",
+        "th": "หนึ่งหลอด หนึ่งรสชาติ",
+        "vi": "Mỗi ống một vị",
+        "pl": "Jeden smak w każdej tubie"
+      }
+    },
+    {
+      "id": "mawashi",
+      "appStoreId": "6843569329",
+      "scheme": "moffapp-mawashi",
+      "icon": "icons/mawashi.jpg",
+      "priority": 10,
+      "enabled": true,
+      "eligible": [
+        "*"
+      ],
+      "showIn": [
+        "glowve",
+        "gravshot",
+        "toppltower",
+        "tsurimobile",
+        "yakou",
+        "macarow",
+        "zekkei",
+        "floepals",
+        "timberyard",
+        "gemstrand"
+      ],
+      "name": {
+        "ja": "Cycle Four",
+        "en": "Cycle Four",
+        "zh": "Cycle Four",
+        "zh-Hant": "Cycle Four",
+        "ko": "Cycle Four",
+        "es": "Cycle Four",
+        "pt": "Cycle Four",
+        "fr": "Cycle Four",
+        "de": "Cycle Four",
+        "it": "Cycle Four",
+        "ru": "Cycle Four",
+        "tr": "Cycle Four",
+        "id": "Cycle Four",
+        "th": "Cycle Four",
+        "vi": "Cycle Four",
+        "pl": "Cycle Four"
+      },
+      "tagline": {
+        "ja": "抜いて落とす、新感覚の4目並べ",
+        "en": "Two-player board game vs CPU",
+        "zh": "抽出再落下，全新玩法的四连棋",
+        "zh-Hant": "抽出再落下，全新玩法的四連棋",
+        "ko": "빼서 다시 떨어뜨리는 새로운 4목",
+        "es": "Duelo a dos o contra la IA",
+        "pt": "Duelo a dois ou contra a IA",
+        "fr": "Duel à deux ou contre l’IA",
+        "de": "Brettspiel für 2 oder gegen KI",
+        "it": "Sfida a due o contro l’IA",
+        "ru": "Дуэль вдвоем или против ИИ",
+        "tr": "Arkadaşla ya da YZ'ye karşı",
+        "id": "Duel berdua atau lawan AI",
+        "th": "เล่นสองคนหรือสู้กับ AI",
+        "vi": "Đấu hai người hoặc với máy",
+        "pl": "Pojedynek we dwoje lub z SI"
       }
     }
   ]
